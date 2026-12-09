@@ -45,7 +45,7 @@ When something breaks (an API returns 502, a disk is almost full, a deploy pipel
 | Layer | Tech |
 |---|---|
 | Frontend | React 19, React Router, Vite, plain CSS |
-| Backend | Node.js (20+), Express 5 |
+| Backend | Node.js (22.22+), Express 5 |
 | Database | MongoDB with Mongoose 9 |
 | Auth | JSON Web Tokens, bcryptjs |
 | Validation | zod |
@@ -127,11 +127,11 @@ Full endpoint list: [docs/API.md](docs/API.md)
 
 ## 4. Setup and Installation
 
-**You need:** Node.js 20 or newer, npm, and MongoDB (one of: local install, Docker, or a free MongoDB Atlas cluster).
+**You need:** Node.js 22.22 or newer, npm, and MongoDB (one of: local install, Docker, or a free MongoDB Atlas cluster).
 
 ```bash
-git clone https://github.com/kl2300032426/opspulse.git
-cd opspulse
+git clone https://github.com/kl2300032426/oppulse.git
+cd oppulse
 
 # install root, server and client packages
 npm run install:all
@@ -182,15 +182,23 @@ cd server && NODE_ENV=production npm start
 
 ## 6. Screenshots
 
-| Dashboard | Incident list |
-|---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Incidents](docs/screenshots/incidents.png) |
+**Dashboard** – active incidents, SEV1 count, MTTR, incidents by status and severity
 
-| Incident detail + timeline | Report incident |
-|---|---|
-| ![Detail](docs/screenshots/incident-detail.png) | ![New](docs/screenshots/new-incident.png) |
+![Dashboard](docs/screenshots/dashboard.png)
 
-Demo video: _add link here_
+**Incident list** – search, filters, sorting and pagination
+
+![Incident list](docs/screenshots/incidents.png)
+
+**Report an incident** – form with client and server validation
+
+![Report incident](docs/screenshots/new-incident.png)
+
+<!-- Add after taking it:
+**Incident detail** – status control, resolution note and activity timeline
+
+![Incident detail](docs/screenshots/incident-detail.png)
+-->
 
 ## 7. Testing and Known Limitations
 
